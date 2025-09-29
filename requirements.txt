@@ -1,0 +1,22 @@
+# Core dependencies
+python-dotenv>=1.0.0
+openai>=1.12.0
+gradio>=4.16.0
+
+# LangChain and related
+langchain>=0.1.0
+langchain-community>=0.0.16
+langchain-openai>=0.0.5
+faiss-cpu>=1.7.4
+tiktoken>=0.5.2
+
+# Document handling
+python-magic-bin>=0.4.14  # For Windows
+pypdf>=3.17.1
+pandas>=2.1.4
+
+# Firebase
+firebase-admin>=6.3.0
+
+# Utilities
+numpy>=1.24.0
